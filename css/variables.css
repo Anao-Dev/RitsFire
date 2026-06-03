@@ -1,0 +1,26 @@
+:root {
+  --color-black: #111111;
+  --color-dark: #1a1a1a;
+  --color-surface: #f3f3f3;
+  --color-card: #ffffff;
+  --color-white: #ffffff;
+  --color-page: #ffffff;
+  --color-soft: #f7f7f7;
+  --color-line: #dedede;
+  --color-text: #1a1a1a;
+  --color-muted: #5b5b5b;
+  --color-red: #cc2200;
+  --color-red-strong: #e63000;
+  --color-whatsapp: #25d366;
+
+  --font-sans: "Inter", "Poppins", Arial, sans-serif;
+  --container-max: 1180px;
+  --nav-height: 150px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --shadow-nav: 0 16px 34px rgba(26, 26, 26, 0.12);
+  --shadow-card: 0 18px 45px rgba(26, 26, 26, 0.09);
+  --transition-fast: 180ms ease;
+  --transition: 260ms ease;
+  --section-space: 112px;
+}
